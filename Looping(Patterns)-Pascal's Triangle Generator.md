@@ -4,13 +4,13 @@ This project demonstrates a simple Python program to generate **Pascalâ€™s 
 
 ---
 
-## ðŸŽ¯ Aim
+## Aim
 
 To write a Python program that generates **Pascal's Triangle** using numbers. The number of rows is accepted from the user.
 
 ---
 
-## ðŸ§  Algorithm
+## Algorithm
 
 1. Start the program.
 2. Input the number of rows from the user.
@@ -26,7 +26,7 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 
 ---
 
-## ðŸ§ª Program
+## Program
 
 ```python
 import math
